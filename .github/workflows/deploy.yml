@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: 20
           cache: "npm"
-      - run: npm ci
+      - run: npm install
       # CRA 경고 때문에 CI가 멈추지 않도록
       - run: npm run build
         env:
